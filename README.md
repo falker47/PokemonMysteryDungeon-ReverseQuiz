@@ -1,10 +1,12 @@
 # PMD Reverse Quiz
 
+> **Moved.** The Reverse Quiz now lives with the Save Editor in [falker47/PokemonMysteryDungeon-Tools](https://github.com/falker47/PokemonMysteryDungeon-Tools) (`apps/reverse-quiz/`, full history preserved) and runs at **https://falker47.github.io/PokemonMysteryDungeon-Tools/reverse-quiz/**. This repository is kept read-only; the old Netlify address redirects to the new one.
+
 ![PMD Reverse Quiz Hero](pmd-app/public/hero-preview.webp)
 
 A bilingual answer guide for the personality quizzes in classic **Pokémon Mystery Dungeon** games. Select a game, target Pokémon, and gender to see the required nature and which answers award the most points to it.
 
-**Live demo:** https://pokemonmysterydungeon-reversequiz.netlify.app/
+**Live demo:** https://falker47.github.io/PokemonMysteryDungeon-Tools/reverse-quiz/
 
 > The quizzes are randomized. This tool helps steer the score toward a target nature; it cannot guarantee a specific final result on every run.
 
